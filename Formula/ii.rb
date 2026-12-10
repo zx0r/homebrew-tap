@@ -5,19 +5,19 @@ class Ii < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zx0r/ii/releases/download/v0.1.2/ii-aarch64-apple-darwin.tar.gz"
-      sha256 "a210a42dbfcae1903537b7cdb78b225f74a457ac133da3c90d34fe8fb81c50f4"
+      url "https://github.com/zx0r/ii/releases/download/v0.1.3/ii-aarch64-apple-darwin.tar.gz"
+      sha256 "2665d352c38cd5d4056464b23ca5ee61534b520cf7ce777e6f1dd5d72fbc1cb2"
     end
     on_intel do
-      url "https://github.com/zx0r/ii/releases/download/v0.1.2/ii-x86_64-apple-darwin.tar.gz"
-      sha256 "1b994bdea919259cd33bca001a8abdc0ecc6ec2e1c2c1aa18254bede2085c03d"
+      url "https://github.com/zx0r/ii/releases/download/v0.1.3/ii-x86_64-apple-darwin.tar.gz"
+      sha256 "29613e8a883ec9af7df8bf2556b8608f12f4d80a0ab5d1db13f3d019a2982682"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/zx0r/ii/releases/download/v0.1.2/ii-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e4e54fab146c8029d95214686ff57b292679170b12c88e9c9a0ccb3649025502"
+      url "https://github.com/zx0r/ii/releases/download/v0.1.3/ii-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3712c310240a2d2d0a49a5ed3e3c5ea23e9ea9f4c03d569eae695834b665ef5b"
     end
   end
 
@@ -26,6 +26,6 @@ class Ii < Formula
   end
 
   test do
-    assert_match "ii 0.1.2", shell_output("#{bin}/ii --version")
+    assert_match "ii 0.1.3", shell_output("#{bin}/ii --version")
   end
 end
